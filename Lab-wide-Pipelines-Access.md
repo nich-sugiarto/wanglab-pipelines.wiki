@@ -11,6 +11,7 @@ What this does is point your computer to the locations of important files (e.g. 
 
 # Configure your `.bashrc`
 ## Reference the Lab's Installation of Conda
+All setup was done using DartFS's [tutorial on shared Conda installations](https://services.dartmouth.edu/TDClient/1806/Portal/KB/ArticleDet?ID=73076).  
 Under user the comment `# User specific aliases and functions` add the following line:
 ```
 source /dartfs-hpc/rc/lab/W/WangX/sharedconda/miniconda/etc/profile.d/conda.sh
